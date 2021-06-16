@@ -7,10 +7,10 @@
 * Scorecard Link: [https://docs.google.com/spreadsheets/d/1DgVd2ydpTT9bt7L6OV3y82368s7zuESjFU6tN9fXTlw/edit?usp=sharing](https://docs.google.com/spreadsheets/d/1DgVd2ydpTT9bt7L6OV3y82368s7zuESjFU6tN9fXTlw/edit?usp=sharing)
 ## Feature List
 
-* Product Listings
-* Shopping Cart
+* Product Listings (CRUD)
+* Shopping Cart (CRUD)
 * Search, with dynamic suggestions
-* ~~Comments/Reviews~~
-* User Toggle for Website Theme (similar to dark mode/light mode)
+* Comments/Reviews (CRUD)
+* BONUS: User Toggle for Website Theme (similar to dark mode/light mode)
 * BONUS: Wallet/Credits for Purchasing
-* BONUS: Auction using Websockets
+* EXTRA BONUS: Auction using Websockets
