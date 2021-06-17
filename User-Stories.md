@@ -22,7 +22,7 @@
     2. I want to be redirected to the home page when I log out
 
 ### User Profile Page 
-- As a logged in user, I access [user profile page/drop-down menu] on the navigation bar
+- As a logged in user, I access User Profile Page on the navigation bar
 - On the User Profile page, there are links to Product Listings that I purchased
 
 ### Search For An Item
