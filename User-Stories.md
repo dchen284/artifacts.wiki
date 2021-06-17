@@ -35,6 +35,8 @@
 - On the specific product listing page:
     1. I want to see the product and its descriptions, reviews, etc
     2. As a logged in user I want to be able to add the listing to my shopping cart. If there is more than one available I want to add the quantity I desire.
+- As a logged in user I want to create a product listing, via a button under User Profile.  This button will take me to a form for creating the product listing.
+- As the owner of a product listing, on the product listing page, I want to update or delete the product listing via provided buttons.
 
 ### Reviews
 - As a logged in user I want the option to post a review for an item I previously purchased
