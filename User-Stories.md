@@ -43,16 +43,19 @@
     2. Delete my review
 
 ### Shopping Cart
-- On the navigation bar, I want to click a button to see a page showing my shopping cart
-[this button is/is not disabled if not logged in]
-- If I don’t want to go to the shopping cart page I want the option to see a dropdown of what is currently in my cart 
-- In the shopping cart, [displays] my products
-- When I am ready to purchase the products I want to click “Checkout” and have a confirmation 
-page/modal popup making sure I am ready to purchase.
-Once I confirm I am ready to purchase I want to be redirected back to home
+- If I am logged in, I want to click a button on the navigation bar to see a page showing my shopping cart
+- In the shopping cart, I want to see my products displayed
+    1. If I click a product I want to be linked to the specific product listing page
+- I want the options to:
+    1. Delete the products in my cart
+    2. Update the quantity of items I want 
+[INSERT HERE] Error handling for product no longer available
+- When I am ready to purchase the products I want to click “Checkout” and have a confirmation page/modal popup making sure I am ready to purchase.
+- Once I confirm I am ready to purchase I want to be redirected back to home
+- (BONUS) If I don’t want to go to the shopping cart page I want the option to see a dropdown of what is currently in my cart 
 
 
-Era Themes
+### Era Themes
 
 
 
