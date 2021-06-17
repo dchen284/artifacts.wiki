@@ -27,6 +27,7 @@
 
 ### Search For An Item
 - Whether logged in or not, I want to be able to dynamically search product listings on the navigation bar
+- Click Search will take the user to a search page.
 
 ### Product Listings
 - As an unregistered user I want to see product listings on the main page 
