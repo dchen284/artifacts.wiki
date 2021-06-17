@@ -57,6 +57,8 @@
 
 
 ### Era Themes
+- I want to choose a theme whatever page I am on through a drop-down
+(For example, If I want to look at everything through the Ancient Egypt lens I want the color scheme for that theme to take over)
 
 
 
