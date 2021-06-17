@@ -53,6 +53,7 @@
 - When I am ready to purchase the products I want to click “Checkout” and have a confirmation page/modal popup making sure I am ready to purchase.
 - Once I confirm I am ready to purchase I want to be redirected back to home
 - (BONUS) If I don’t want to go to the shopping cart page I want the option to see a dropdown of what is currently in my cart 
+- (BONUS) If I am not logged in I want to put products in a shopping cart and when I try and checkout be prompted to signup/login
 
 
 ### Era Themes
