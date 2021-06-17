@@ -25,4 +25,37 @@
 - As a logged in user, I access [user profile page/drop-down menu] on the navigation bar
 - On the User Profile page, there are links to Product Listings that I purchased
 
+### Search For An Item
+- Whether logged in or not, I want to be able to dynamically search product listings on the navigation bar
+
+### Product Listings
+- As an unregistered user I want to see product listings on the main page 
+- On the main page:
+    1. I want a filtered list of 5 products per era available 
+- On the specific product listing page:
+    1. I want to see the product and its descriptions, reviews, etc
+    2. As a logged in user I want to be able to add the listing to my shopping cart. If there is more than one available I want to add the quantity I desire.
+
+### Reviews
+- As a logged in user I want the option to post a review for an item I previously purchased
+- As the owner of the review post I want the options to:
+    1. Update my review
+    2. Delete my review
+
+### Shopping Cart
+- On the navigation bar, I want to click a button to see a page showing my shopping cart
+[this button is/is not disabled if not logged in]
+- If I don’t want to go to the shopping cart page I want the option to see a dropdown of what is currently in my cart 
+- In the shopping cart, [displays] my products
+- When I am ready to purchase the products I want to click “Checkout” and have a confirmation 
+page/modal popup making sure I am ready to purchase.
+Once I confirm I am ready to purchase I want to be redirected back to home
+
+
+Era Themes
+
+
+
+
+
 
