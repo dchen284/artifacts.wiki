@@ -5,28 +5,28 @@
 * Headers:
 * Body:
 
-# PREHISTORIC:
+# PREHISTORIC (before 3000 BC):
 ## Color Scheme:
 
 ## Fonts:
 * Headers:
 * Body:
 
-# ANTIQUITIES:
+# ANTIQUITIES (3000 BC - 1500 AD):
 ## Color Scheme:
 
 ## Fonts:
 * Headers:
 * Body:
 
-# MODERN:
+# MODERN (1500 AD - 2100 AD):
 ## Color Scheme:
 
 ## Fonts:
 * Headers:
 * Body:
 
-# FUTURE:
+# FUTURE (after 2100 AD):
 ## Color Scheme:
 
 ## Fonts:
