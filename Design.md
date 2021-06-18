@@ -5,14 +5,14 @@
 * Headers:
 * Body:
 
-# ANTIQUITIES:
+# PREHISTORIC:
 ## Color Scheme:
 
 ## Fonts:
 * Headers:
 * Body:
 
-# MEDIEVAL:
+# ANTIQUITIES:
 ## Color Scheme:
 
 ## Fonts:
