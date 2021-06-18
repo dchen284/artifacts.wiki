@@ -5,12 +5,30 @@
 * Headers:
 * Body:
 
-# ANCIENT EGYPT:
+# ANTIQUITIES:
 ## Color Scheme:
 
 ## Fonts:
 * Headers:
 * Body:
 
-# List other Category Schemes
+# MEDIEVAL:
+## Color Scheme:
 
+## Fonts:
+* Headers:
+* Body:
+
+# MODERN:
+## Color Scheme:
+
+## Fonts:
+* Headers:
+* Body:
+
+# FUTURE:
+## Color Scheme:
+
+## Fonts:
+* Headers:
+* Body:
