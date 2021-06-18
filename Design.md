@@ -16,7 +16,7 @@
 ## Color Scheme:
 
 ## Fonts:
-* Headers:
+* Headers: https://fonts.google.com/specimen/MedievalSharp?query=medieval#glyphs
 * Body:
 
 # MODERN (1500 AD - 2100 AD):
