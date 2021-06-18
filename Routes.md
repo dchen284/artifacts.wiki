@@ -1,5 +1,3 @@
-# Routes
-
 ### Front-end Route: `/`
 
 This page is the homepage.
