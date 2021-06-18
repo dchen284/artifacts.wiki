@@ -1,14 +1,16 @@
 # MAIN
 ## Color Scheme:
+
 ## Fonts:
-### Headers:
-### Body:
+* Headers:
+* Body:
 
 # ANCIENT EGYPT:
 ## Color Scheme:
+
 ## Fonts:
-### Headers:
-### Body:
+* Headers:
+* Body:
 
 # List other Category Schemes
 
