@@ -28,6 +28,7 @@
 |quantity|int|not null|
 |price|int|not null|
 |name|varchar|not null|
+|description|text|
 |imgURL|varchar|
 |userId|int|not null|
 |categoryId|int|not null|
