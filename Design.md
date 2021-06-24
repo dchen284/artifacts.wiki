@@ -25,10 +25,7 @@ OR Metamorphous https://fonts.google.com/specimen/Metamorphous
 
 # ANTIQUITIES (3000 BC - 1500 AD):
 ## Color Scheme:
-### Option 1:
-![OPTION 1](https://github.com/laurengus17/images/blob/main/Screen%20Shot%202021-06-24%20at%204.30.38%20PM.png)
-### Option 2:
-![OPTION 2](https://github.com/laurengus17/images/blob/main/Screen%20Shot%202021-06-24%20at%204.41.49%20PM.png)
+![OPTION 1](https://github.com/laurengus17/images/blob/main/Screen%20Shot%202021-06-24%20at%204.56.46%20PM.png)
 
 ## Fonts:
 * Headers: MedievalSharp https://fonts.google.com/specimen/MedievalSharp?query=medieval#glyphs
@@ -36,12 +33,7 @@ OR Metamorphous https://fonts.google.com/specimen/Metamorphous
 
 # MODERN (1500 AD - 2100 AD):
 ## Color Scheme:
-### Option 1:
 ![OPTION 1](https://github.com/laurengus17/images/blob/main/Screen%20Shot%202021-06-24%20at%204.32.24%20PM.png)
-### Option 2:
-![OPTION 2](https://github.com/laurengus17/images/blob/main/Screen%20Shot%202021-06-24%20at%204.41.23%20PM.png)
-### Option 3:
-![OPTION 2](https://github.com/laurengus17/images/blob/main/Screen%20Shot%202021-06-24%20at%204.41.39%20PM.png)
 
 ## Fonts:
 * Headers: Montserrat https://fonts.google.com/specimen/Montserrat
