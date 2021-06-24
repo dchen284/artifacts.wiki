@@ -1,5 +1,6 @@
 # MAIN:
 ## Color Scheme:
+![Color Palette](https://drive.google.com/file/d/1B2axExuwe_TJKun7A-qRVMwIWZx7UHU9/view?usp=sharing)
 
 ## Fonts:
 * Headers:
