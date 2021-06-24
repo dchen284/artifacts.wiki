@@ -15,8 +15,9 @@
 ## Color Scheme:
 
 ## Fonts:
-* Headers:
-* Body:
+* Headers: IM FELL https://fonts.google.com/specimen/IM+Fell+English+SC?query=im+fell
+OR Metamorphous https://fonts.google.com/specimen/Metamorphous
+* Body: Lato https://fonts.google.com/specimen/Lato
 
 # ANTIQUITIES (3000 BC - 1500 AD):
 ## Color Scheme:
