@@ -15,6 +15,8 @@
 ## Color Scheme:
 ### Option 1:
 ![OPTION1](https://github.com/laurengus17/images/blob/main/Screen%20Shot%202021-06-24%20at%204.35.40%20PM.png)
+### Option 2:
+![OPTION2](https://github.com/laurengus17/images/blob/main/Screen%20Shot%202021-06-24%20at%204.42.34%20PM.png)
 
 ## Fonts:
 * Headers: IM FELL https://fonts.google.com/specimen/IM+Fell+English+SC?query=im+fell
@@ -26,7 +28,7 @@ OR Metamorphous https://fonts.google.com/specimen/Metamorphous
 ### Option 1:
 ![OPTION 1](https://github.com/laurengus17/images/blob/main/Screen%20Shot%202021-06-24%20at%204.30.38%20PM.png)
 ### Option 2:
-![OPTION 2](https://github.com/laurengus17/images/blob/main/Screen%20Shot%202021-06-24%20at%204.41.23%20PM.png)
+![OPTION 2](https://github.com/laurengus17/images/blob/main/Screen%20Shot%202021-06-24%20at%204.41.49%20PM.png)
 
 ## Fonts:
 * Headers: MedievalSharp https://fonts.google.com/specimen/MedievalSharp?query=medieval#glyphs
