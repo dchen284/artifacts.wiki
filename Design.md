@@ -30,8 +30,8 @@ OR Metamorphous https://fonts.google.com/specimen/Metamorphous
 ## Color Scheme:
 
 ## Fonts:
-* Headers:
-* Body:
+* Headers: Montserrat https://fonts.google.com/specimen/Montserrat
+* Body: Work Sans https://fonts.google.com/specimen/Work+Sans?query=work+sans
 
 # FUTURE (after 2100 AD):
 ## Color Scheme:
