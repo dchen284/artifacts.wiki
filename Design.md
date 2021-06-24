@@ -34,7 +34,10 @@
 
 # FUTURE (after 2100 AD):
 ## Color Scheme:
+### Option 1:
 ![OPTION 1](https://github.com/laurengus17/images/blob/main/Screen%20Shot%202021-06-24%20at%203.57.21%20PM.png)
+
+### Option 2:
 ![OPTION 2](https://github.com/laurengus17/images/blob/main/Screen%20Shot%202021-06-24%20at%203.57.45%20PM.png)
 
 ## Fonts:
