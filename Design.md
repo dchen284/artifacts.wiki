@@ -1,6 +1,6 @@
 # MAIN:
 ## Color Scheme:
-![Color Palette](https://drive.google.com/file/d/1B2axExuwe_TJKun7A-qRVMwIWZx7UHU9/view?usp=sharing)
+![Color Palette](https://github.com/laurengus17/images/blob/main/Screen%20Shot%202021-06-24%20at%203.29.44%20PM.png)
 
 ## Fonts:
 * Headers:
