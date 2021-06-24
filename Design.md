@@ -2,6 +2,11 @@
 ## Color Scheme:
 ![Color Palette](https://github.com/laurengus17/images/blob/main/Screen%20Shot%202021-06-24%20at%203.29.44%20PM.png)
 
+1. #F4F4F2 / rgb(244,244,242)
+2. #E8E8E8 / rgb(232,232,232)
+3. #BBBFCA / rgb(187,191,202)
+4. #495464 / rgb(73,84,100)
+
 ## Fonts:
 * Headers:
 * Body:
