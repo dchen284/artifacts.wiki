@@ -34,6 +34,8 @@
 
 # FUTURE (after 2100 AD):
 ## Color Scheme:
+OPTION 1 (https://github.com/laurengus17/images/blob/main/Screen%20Shot%202021-06-24%20at%203.57.21%20PM.png)
+OPTION 2 (https://github.com/laurengus17/images/blob/main/Screen%20Shot%202021-06-24%20at%203.57.45%20PM.png)
 
 ## Fonts:
 * Headers: https://fonts.google.com/specimen/Orbitron 
