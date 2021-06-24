@@ -41,5 +41,5 @@
 ![OPTION 2](https://github.com/laurengus17/images/blob/main/Screen%20Shot%202021-06-24%20at%203.57.45%20PM.png)
 
 ## Fonts:
-* Headers: https://fonts.google.com/specimen/Orbitron 
-* Body:
+* Headers: Orbitron https://fonts.google.com/specimen/Orbitron 
+* Body: Open Sans https://fonts.google.com/specimen/Open+Sans?query=open+sans
