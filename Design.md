@@ -22,8 +22,8 @@
 ## Color Scheme:
 
 ## Fonts:
-* Headers: https://fonts.google.com/specimen/MedievalSharp?query=medieval#glyphs
-* Body:
+* Headers: MedievalSharp https://fonts.google.com/specimen/MedievalSharp?query=medieval#glyphs
+* Body: Open Sans https://fonts.google.com/specimen/Open+Sans?query=open+sans
 
 # MODERN (1500 AD - 2100 AD):
 ## Color Scheme:
@@ -42,4 +42,4 @@
 
 ## Fonts:
 * Headers: Orbitron https://fonts.google.com/specimen/Orbitron 
-* Body: Open Sans https://fonts.google.com/specimen/Open+Sans?query=open+sans
+* Body: Roboto https://fonts.google.com/specimen/Roboto?query=roboto
